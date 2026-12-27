@@ -799,7 +799,7 @@ run;
 data merge_final3 ;
 set merge_final2;
 if final_brand in( 'TOSTITOS' , 'DORITOS') ;
-if final_brand  = 'DOSTITOS' then a  = 1 ; else a = 0;
+if final_brand  = 'DORITOS' then a  = 1 ; else a = 0;
 run;
 
 proc logistic data=merge_final3;
